@@ -79,7 +79,7 @@ A web-based project designed to analyze CVs and provide useful information to us
 1. Clone the repository:
 
    ```bash
-   git clone YOUR_GITHUB_REPOSITORY_URL
+   git clone https://github.com/KhawarAli09/Portfolio.git
    ```
 
 2. Navigate to the project directory:
